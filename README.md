@@ -1,5 +1,20 @@
 # Bases
 
+RouterLinks
+RouterLink
+RouterLinkActive
+[routerLinkActiveOptions]
+
+interfaces
+
+property bidign, event biding, interpolation 
+
+inputs, output, 
+
+Computed & Writtable signals 
+
+@if, @else, @for
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.19.
 
 ## Development server
